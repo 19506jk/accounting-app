@@ -6,7 +6,7 @@ import { playwright } from '@vitest/browser-playwright';
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), '');
   const vitePort = Number(env.VITE_PORT) || 5173;
-  const apiProxyTarget = env.VITE_API_PROXY_TARGET || 'http://localhost:5000';
+  const apiProxyTarget = env.VITE_API_PROXY_TARGET || 'http://localhost:5050';
   const tailnetHost = env.TAILNET_HOST;
   const magicDnsHost = tailnetHost || 'endian-prod.tail8f0744.ts.net';
   const hmrClientPort = Number(env.VITE_HMR_CLIENT_PORT) || 8443;
