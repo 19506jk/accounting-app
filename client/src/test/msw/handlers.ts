@@ -17,5 +17,6 @@ export const handlers = [
   http.get('/api/contacts', () => HttpResponse.json({ contacts: [] })),
   http.get('/api/settings', () => HttpResponse.json({ values: { church_timezone: 'UTC' } })),
   http.get('/api/tax-rates', () => HttpResponse.json({ tax_rates: [] })),
+  http.get('/api/fiscal-periods', () => HttpResponse.json({ fiscal_periods: [] })),
   http.get('/api/dashboard', () => HttpResponse.json({})),
 ]
