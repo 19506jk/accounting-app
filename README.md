@@ -107,17 +107,17 @@ pnpm run dev
 
 Open `http://localhost:5173`.
 
-In local development, Vite proxies `/api` requests to `http://localhost:5000`.
+In local development, Vite proxies `/api` requests to `http://localhost:5050`.
 
 Port convention used in this repo:
 
 - Client Vite: `5173`
-- Dev API: `5000`
+- Dev API: `5050`
 - Test API: `5001`
 - E2E Vite: `5174`
 - Prod/pm2 API: `4000`
 
-`AGENTS.md` mentions port `4000` for the server because that is the production/pm2 convention. Local `pnpm run dev` runs on `5000`.
+`AGENTS.md` mentions port `4000` for the server because that is the production/pm2 convention. Local `pnpm run dev` runs on `5050`.
 
 ## Environment Variables
 
@@ -128,7 +128,7 @@ Use the `.env.example` files as the source of truth. Do not commit `.env` files 
 | Variable | Purpose |
 | --- | --- |
 | `NODE_ENV` | Runtime environment |
-| `PORT` | Express port; local template defaults to `4000`, while `pnpm run dev` overrides to `5000` |
+| `PORT` | Express port; local template defaults to `4000`, while `pnpm run dev` overrides to `5050` |
 | `DB_HOST` | PostgreSQL host for dev and test |
 | `DB_PORT` | PostgreSQL port |
 | `DB_NAME_DEV` | Development database name |
